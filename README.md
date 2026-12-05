@@ -1,16 +1,13 @@
-## Hi there 👋
+# firstRateiT contributors
 
-<!--
-**firstRateiT/firstrateit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This is the sign-up point for people who want to contribute to firstRateiT.
 
-Here are some ideas to get you started:
+## Become a contributor
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+1. Sign in to GitHub (a free account is fine).
+2. Open the [contributor access request](../../issues/new?template=contributor-access.yml) and fill in the short form.
+3. The team reviews every request and replies on your request. Approved contributors are given access to the project.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the ground rules.
+
+firstRateiT is a name of F.R. IT LLC.

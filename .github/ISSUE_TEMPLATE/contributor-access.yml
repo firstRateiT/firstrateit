@@ -1,0 +1,34 @@
+name: Request contributor access
+description: Ask to join the firstRateiT team as a contributor.
+title: "Contributor access: "
+labels: ["contributor-request"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for your interest! The team reviews every request and replies here. Please don't share private information such as your address or phone number.
+  - type: dropdown
+    id: role
+    attributes:
+      label: How would you like to help?
+      multiple: true
+      options: [C / systems code, Python, JavaScript / web, WordPress / PHP, Design and art, Writing and docs, Auctions / business sales, Testing, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: About you
+      description: A few lines on your experience, with links to past work if you have any.
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: What would you like to work on first?
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Agreement
+      options:
+        - label: I have read CONTRIBUTING.md and agree to the ground rules.
+          required: true
