@@ -11,7 +11,7 @@ body:
     attributes:
       label: How would you like to help?
       multiple: true
-      options: [C / systems code, Python, JavaScript / web, WordPress / PHP, Design and art, Writing and docs, Auctions / business sales, Testing, Other]
+      options: [C programming, Game design, Design and art, Writing and copy, Marketing and growth, Auctions / business sales, Testing, Other]
     validations:
       required: true
   - type: textarea
