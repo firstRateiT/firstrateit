@@ -228,7 +228,7 @@ const T=[1,2,3,0,6,7,8,9,6,7];
 document.getElementById('gimg').src=F[0];
 const st=document.getElementById('gstrip');
 st.innerHTML=T.map(i=>'<button type="button" class="'+(i===0?'cur':'')+'" aria-label="Photo" data-i="'+i+'" style="background-image:url('+F[i]+')"></button>').join('');
-const go=()=>{document.getElementById('seat').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});setTimeout(()=>document.getElementById('em').focus({preventScroll:true}),500)};
+const go=()=>{document.getElementById('seat').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});setTimeout(()=>(document.querySelector('#seat .btn')||{focus(){}}).focus({preventScroll:true}),500)};
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',go));
 st.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.getElementById('gimg').src=F[+b.dataset.i];[...st.children].forEach(c=>c.classList.toggle('cur',c===b))});
 const gt=document.getElementById('gtime');const tick=()=>{const d=new Date();gt.textContent=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')+':'+String(d.getSeconds()).padStart(2,'0')};tick();setInterval(tick,1000);
