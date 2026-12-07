@@ -6,12 +6,12 @@ body:
   - type: markdown
     attributes:
       value: Thanks for your interest! The team reviews every request and replies here. Please don't share private information such as your address or phone number.
-  - type: dropdown
+  - type: input
     id: role
     attributes:
-      label: How would you like to help?
-      multiple: true
-      options: [C programming, Game design, Design and art, Writing and copy, Marketing and growth, Auctions / business sales, Testing, Other]
+      label: What role do you want to play?
+      description: From auctioneer to zookeeper, any role is a contribution.
+      placeholder: e.g. auctioneer, bounty hunter, firefighter, lawmaker, missionary, nurse, police officer
     validations:
       required: true
   - type: textarea
